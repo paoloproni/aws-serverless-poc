@@ -1,0 +1,24 @@
+{
+    "ok": true,
+    "identity": {
+        "UserId": "AROAU6GDW5HKR77PJEV7C:poc-lambda",
+        "Account": "***",
+        "Arn": "arn:aws:sts::339712862677:assumed-role/poc-lambda-role-e01k02ul/poc-lambda",
+        "ResponseMetadata": {
+            "RequestId": "628db316-d3e5-440d-9d8b-9fc2c4eac1f5",
+            "HTTPStatusCode": 200,
+            "HTTPHeaders": {
+                "x-amzn-requestid": "628db316-d3e5-440d-9d8b-9fc2c4eac1f5",
+                "x-amz-sts-extended-request-id": "MTpldS1zb3V0aC0xOjE3NjEyNjA5NzU3NzI6UjplS2VVZjFqRQ==",
+                "content-type": "text/xml",
+                "content-length": "451",
+                "date": "Thu, 23 Oct 2025 23:09:35 GMT"
+            },
+            "RetryAttempts": 0
+        }
+    },
+    "buckets": [
+        "kb-contoterzi",
+        "kb-contoterzi-milan"
+    ]
+}
